@@ -1,0 +1,19 @@
+{
+  "name": "nuxt-redis-cache",
+  "private": true,
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "start": "nuxt start"
+  },
+  "overrides": {
+    "vue": "latest"
+  },
+  "dependencies": {
+    "axios": "^1.7.2",
+    "ioredis": "^5.3.2",
+    "nuxt": "latest",
+    "pinia": "^3.0.3",
+    "@pinia/nuxt": "^0.11.2"
+  }
+}
